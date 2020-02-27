@@ -8,7 +8,7 @@ The tutorial for the Route Rating web application can be found [here]().
 
 ## Contribution
 
-Information regarding contribution can be found [here]().
+Information regarding contribution can be found [here](https://github.com/LukeShay/route-rating/wiki/Contribution).
 
 ***
 
